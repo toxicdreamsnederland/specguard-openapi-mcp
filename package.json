@@ -1,0 +1,22 @@
+{
+  "name": "specguard-openapi-mcp",
+  "version": "1.0.0",
+  "description": "SpecGuard OpenAPI 3.0/3.1 Linter, OWASP API Top 10 Audit, Breaking Diff & Mock MCP Server (Toxic Dreams / DynoNode)",
+  "type": "module",
+  "bin": {
+    "specguard-mcp": "index.mjs"
+  },
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "license": "MIT",
+  "author": "Toxic Dreams (d/b/a DynoNode)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toxicdreamsnederland/specguard-openapi-mcp.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
