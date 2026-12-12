@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.toxicdreamsnederland/specguard-openapi-mcp",
+  "title": "SpecGuard OpenAPI Linter & Mock MCP",
+  "description": "Deterministic OpenAPI 3.1 OWASP linter, SemVer breaking-change diff, instant mock & MCP compiler.",
+  "websiteUrl": "https://specguard.dynonode.com",
+  "repository": {
+    "url": "https://github.com/toxicdreamsnederland/specguard-openapi-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://specguard.dynonode.com/mcp"
+    }
+  ]
+}
